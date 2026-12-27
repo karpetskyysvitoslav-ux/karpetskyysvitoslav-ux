@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Sviatoslav Karpetskyy
 
-<!--
-**karpetskyysvitoslav-ux/karpetskyysvitoslav-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Backend Developer focused on Python web applications, relational and vector databases, and practical AI integrations.
 
-Here are some ideas to get you started:
+## Tech Stack
+- **Backend:** Python, Flask
+- **Databases:** SQLite, PostgreSQL, pgvector
+- **AI / LLM:** RAG pipelines, local Ollama models, AI agents
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Project
+### [FitLog AI — Workout Journal](https://github.com/karpetskyysvitoslav-ux/workout-journal)
+A workout journal web application built with Flask, SQLite, PostgreSQL/pgvector RAG, and a local Ollama AI agent for logging trainings and querying workout knowledge.
+
+## Links
+- **Portfolio:** https://karpetskyysvitoslav-ux.github.io
+- **GitHub:** https://github.com/karpetskyysvitoslav-ux
